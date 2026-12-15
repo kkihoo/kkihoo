@@ -3,7 +3,8 @@
   <img src="assets/incheon.gif" width="100%" alt="Ki-Hun Kim, Industrial Engineering at Inha University. A truck passes the port of Incheon at sunset.">
 </picture>
 
-I'm a master's student in the [System Design & Optimization Lab](https://sites.google.com/view/sdolab/home) at Inha University. I use **combinatorial optimization and reinforcement learning** to study vehicle routing and 3D packing.
+I'm a master's student in the [System Design & Optimization Lab](https://sites.google.com/view/sdolab/home) at Inha University.<br>
+My research combines **combinatorial optimization** and **reinforcement learning** for vehicle routing and 3D packing.
 
 ## Research
 
