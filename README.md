@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/incheon.svg">
-  <img src="assets/incheon.gif" width="100%" alt="Ki-Hun Kim, Industrial Engineering at Inha University. A truck passes the port of Incheon at sunset.">
-</picture>
+<img src="assets/incheon.gif" width="100%" alt="Ki-Hun Kim, Industrial Engineering at Inha University. A truck passes the port of Incheon at sunset.">
 
 I'm a master's student in the [System Design & Optimization Lab](https://sites.google.com/view/sdolab/home) at Inha University.<br>
 My research combines **combinatorial optimization** and **reinforcement learning** for vehicle routing and 3D packing.
@@ -20,7 +17,7 @@ I study how reinforcement learning agents can make room for high-priority items 
 
 - **Outstanding Thesis Award** — [22nd KIIE Master's Thesis Competition](https://kiie.org/board/board.asp?Action=content&B_CATE=BBS1&GotoPage=1&b_code=10401), 2026
 - **Honorable Mention** — [POSTECH OIBC Challenge](https://dataen.ai/notice/b1f99a8f-c8d4-450e-adf2-d378bd3c8974), 2026
-- **Award of Excellence** — [Inha AI Challenge](https://aix.inha.ac.kr/programs/education/aichallenge/?vid=38), 2026 (Graduate Division)
+- **Award of Excellence** — [Inha AI Challenge](https://aix.inha.ac.kr/programs/education/aichallenge/?vid=38), 2026
 
 ## Selected Projects
 
