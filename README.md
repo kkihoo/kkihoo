@@ -1,4 +1,4 @@
-<img src="assets/incheon.gif" width="100%" alt="Ki-Hun Kim, Industrial Engineering at Inha University. A truck passes the port of Incheon at sunset.">
+<img src="assets/harbor.svg" width="100%" alt="Ki-Hun Kim, Industrial Engineering at Inha University. A truck passes the port of Incheon at sunset.">
 
 I'm a master's student in the [System Design & Optimization Lab](https://sites.google.com/view/sdolab/home) at Inha University.<br>
 My research combines **combinatorial optimization** and **reinforcement learning** for vehicle routing and 3D packing.
