@@ -1,22 +1,31 @@
-![Ki-Hun Kim · Industrial Engineering, Inha University. A truck passes the port of Incheon at sunset.](assets/incheon.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/incheon.svg">
+  <img src="assets/incheon.gif" width="100%" alt="Ki-Hun Kim, Industrial Engineering at Inha University. A truck passes the port of Incheon at sunset.">
+</picture>
 
-I study **operations research and reinforcement learning** at Inha University. What good is a short delivery route if the driver has to unload half the truck at the first stop?
+I'm a master's student in the [System Design & Optimization Lab](https://sites.google.com/view/sdolab/home) at Inha University. I use **combinatorial optimization and reinforcement learning** to study vehicle routing and 3D packing.
 
 ## Research
 
 <img src="assets/route.svg" width="26" align="center" alt=""> **Vehicle routing with 3D loading**
 
-I use branch-price-and-cut to find short routes and check whether the boxes fit, have enough support, and can be unloaded in delivery order.
+I use branch-price-and-cut to plan delivery routes that allow boxes to be loaded securely and unloaded in delivery order.
 
-<img src="assets/cargo.svg" width="26" align="center" alt=""> **Priority-aware online bin packing**
+<img src="assets/cargo.svg" width="26" align="center" alt=""> **Priority-aware online 3D bin packing**
 
-When boxes arrive one at a time, where should the next one go? I study how reinforcement learning policies balance space utilization and item priority.
+I study how reinforcement learning agents can make room for high-priority items while using space efficiently as boxes arrive one at a time.
 
-## Selected projects
+## Awards & Competitions
+
+- **Top Excellence Award** — [22nd KIIE Master's Thesis Competition](https://kiie.org/board/board.asp?Action=content&B_CATE=BBS1&GotoPage=1&b_code=10401), 2026
+- **Encouragement Award** — [POSTECH OIBC Challenge](https://dataen.ai/notice/b1f99a8f-c8d4-450e-adf2-d378bd3c8974), 2026 (Team Lead)
+- **Excellence Award** — [Inha AI Challenge](https://aix.inha.ac.kr/programs/education/aichallenge/?vid=38), 2026 (Graduate Division)
+
+## Selected Projects
 
 <img src="assets/crane.svg" width="26" align="center" alt=""> [**OGC NEXUS**](https://github.com/kkihoo/OGC-2026---Optimization-Grand-Challenge) · 2026 Optimization Grand Challenge
 
-I combined evolutionary search and CP-SAT to schedule when blocks enter and leave each bay, choose their positions, and keep crane paths clear.
+I combined evolutionary search and CP-SAT to schedule when ship blocks enter and leave each bay, choose their positions, and keep crane paths clear.
 
 <img src="assets/vision.svg" width="26" align="center" alt=""> [**YOLO + ViTPose**](https://github.com/kkihoo/YOLO-ViTPose-Fine-Tuning-) · Computer vision
 
