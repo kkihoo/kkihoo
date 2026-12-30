@@ -15,9 +15,9 @@ I use branch-price-and-cut to plan delivery routes that allow boxes to be loaded
 
 ## Awards & Competitions
 
-- **Outstanding Thesis Award** — [22nd KIIE Master's Thesis Competition](https://kiie.org/board/board.asp?Action=content&B_CATE=BBS1&GotoPage=1&b_code=10401), 2026
-- **Honorable Mention** — [POSTECH OIBC Challenge](https://dataen.ai/notice/b1f99a8f-c8d4-450e-adf2-d378bd3c8974), 2026
-- **Award of Excellence** — [Inha AI Challenge](https://aix.inha.ac.kr/programs/education/aichallenge/?vid=38), 2026
+- **Top Excellence Award** — [22nd KIIE Master's Thesis Competition](https://kiie.org/board/board.asp?Action=content&B_CATE=BBS1&GotoPage=1&b_code=10401), 2026
+- **Encouragement Award** — [POSTECH OIBC Challenge](https://dataen.ai/notice/b1f99a8f-c8d4-450e-adf2-d378bd3c8974), 2026
+- **Excellence Award** — [Inha AI Challenge](https://aix.inha.ac.kr/programs/education/aichallenge/?vid=38), 2026
 
 ## Selected Project
 
